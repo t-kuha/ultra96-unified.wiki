@@ -8,7 +8,7 @@
 
 - Kernel
 
-  - Enable __FS_FUSE__ option in Linux Kernel
+  - Enable __CONFIG_FUSE_FS__ option in Linux Kernel
 
 ***
 
